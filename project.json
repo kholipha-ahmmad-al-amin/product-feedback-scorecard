@@ -1,0 +1,17 @@
+{
+  "number": 550,
+  "name": "product-feedback-scorecard",
+  "title": "Product Feedback Scorecard",
+  "niche": "feedback voting and theme extraction",
+  "target_user": "product teams",
+  "primary_skill": "TypeScript product UX",
+  "secondary_skills": "Scorecard, validation, documentation, privacy-aware sample data",
+  "stack": "web",
+  "kind": "web",
+  "workflow": "combine evidence into an explainable readiness or health score for feedback voting and theme extraction.",
+  "input_data": "metric records",
+  "expected_output": "scorecard with component breakdown",
+  "uniqueness": "Domain product-feedback addresses feedback voting and theme extraction; workflow scorecard uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 55,
+  "workflow_index": 10
+}
